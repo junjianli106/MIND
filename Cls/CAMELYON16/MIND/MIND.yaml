@@ -1,0 +1,59 @@
+General:
+    comment:
+    seed: 2024
+    fp16: False
+    amp_level: O2
+    precision: 32
+    multi_gpu_mode: dp
+    gpus: [0]
+    epochs: &epoch 1000
+    grad_acc: 4
+    frozen_bn: False
+    patience: 40
+    server: test #train #test
+    log_path: logs/
+
+Data:
+    dataset_name: ClsTwoScaleData
+    data_high_dir: /mnt/HDD_12T/wsi_features/AlignFeats/CAMELYON16/feats-m20-s448-conch_v1_5/pt_files/
+    data_low_dir: /mnt/HDD_12T/wsi_features/AlignFeats/CAMELYON16/feats-m10-s448-conch_v1_5/pt_files/
+    label_dir: splits/4foldcls/camelyon16/
+    sampling_seed: 42
+    n_shot: 16
+
+    train_dataloader:
+        batch_size: 1
+        num_workers: 8
+
+    test_dataloader:
+        batch_size: 1
+        num_workers: 8
+
+Model:
+    name: MIND
+    n_classes: 2
+    survival: False
+    input_size: 768
+    encoder_model: TITAN
+    nested_description_path: ./prompt/camelyon16/camelyon16.json
+    entity_topk: 3
+    use_learned_prompts: False
+    prompt_n_ctx: 16
+    tau_s: 0.07
+    tau_c: 0.07
+    beta: 1.0
+    lambda_s: 0.5
+    lambda_c: 0.5
+    eta: 1.0
+    lambda_e: 1.0
+
+Optimizer:
+    opt: adam
+    lr: 0.001
+    opt_eps: null
+    opt_betas: null
+    momentum: null
+    weight_decay: 0.00001
+
+Loss:
+    base_loss: CrossEntropyLoss

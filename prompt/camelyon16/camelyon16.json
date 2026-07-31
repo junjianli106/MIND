@@ -1,0 +1,136 @@
+{
+  "slide_level": {
+    "normal": {
+      "description": "The lymph node architecture is preserved, with recognizable cortex, paracortex, and medulla. Subcapsular, cortical, and medullary sinuses remain patent and contain only scattered lymphocytes and sinus histiocytes. Lymphoid follicles and germinal centers are orderly and not compressed or replaced. No cohesive epithelial-like cell nests, glandular structures, stromal desmoplasia, or destructive infiltrative growth are identified."
+    },
+    "abnormal": {
+      "description": "The normal lymph node architecture is partially or completely effaced by metastatic epithelial tumor cells. Metastatic deposits may first involve the subcapsular sinus and then extend into the cortical or deeper nodal parenchyma. Tumor cells show cohesive, nested, sheet-like, cord-like, glandular, or single-cell infiltrative patterns, often with marked cytologic atypia, conspicuous size/color contrast against background lymphocytes, stromal desmoplasia, and sometimes focal necrosis. Architectural distortion, sinus expansion by tumor emboli, and compression or replacement of follicles support metastasis."
+    }
+  },
+  "entity_level": {
+    "description": "The entity level captures diagnostically meaningful tissue compartments, lesion foci, and microenvironment structures relevant to lymph node metastasis detection in CAMELYON16, emphasizing spatial localization, tumor distribution, and major mimickers.",
+    "entities": [
+      {
+        "name": "Lymphoid follicles and germinal centers",
+        "description": "Round to oval B-cell-rich nodular structures with germinal centers surrounded by mantle zones. In benign lymphoid tissue they are relatively well-formed and orderly. During metastatic infiltration, follicles may be compressed, displaced, atrophic, or completely replaced by tumor cells.",
+        "related_cell_focus": [
+          "Cell size",
+          "Nuclear morphology",
+          "Nuclear atypia",
+          "Cell arrangement"
+        ]
+      },
+      {
+        "name": "Lymph sinuses (Subcapsular/Cortical/Medullary)",
+        "description": "Open lymphatic channels lined by endothelium and containing scattered lymphocytes or sinus histiocytes. The subcapsular sinus is a critical early site of metastatic involvement in breast cancer, where tumor cells may appear as intrasinusoidal emboli, cohesive clusters, or creeping epithelial cells along the sinus space.",
+        "related_cell_focus": [
+          "Cell-sinus relationship",
+          "Cell arrangement",
+          "Cell size",
+          "Cytoplasmic features",
+          "Infiltrative growth features"
+        ]
+      },
+      {
+        "name": "Metastatic tumor nest/focus",
+        "description": "Atypical epithelial tumor cells forming cohesive nests, syncytial groups, sheets, cords, gland-like structures, or isolated tumor cells within lymph node tissue. These foci should be assessed for metastatic burden according to CAMELYON16-style size categories: macrometastasis (>2 mm), micrometastasis (0.2-2 mm), and isolated tumor cells (ITCs, <=0.2 mm or single cells/small clusters).",
+        "related_cell_focus": [
+          "Cell arrangement",
+          "Cell size",
+          "Nuclear morphology",
+          "Nuclear atypia",
+          "Cytoplasmic features",
+          "Mucin/vacuoles"
+        ]
+      },
+      {
+        "name": "Tumor-stroma interface",
+        "description": "The boundary where metastatic tumor cells meet residual lymphoid stroma. This area is important for recognizing infiltrative growth, including irregular advancing edges, single-cell infiltration, cord-like extension, or Indian-file spread, sometimes accompanied by stromal fibroblastic reaction or lymphocytic response.",
+        "related_cell_focus": [
+          "Infiltrative growth features",
+          "Cell-stroma relationship",
+          "Nuclear atypia",
+          "Cell arrangement"
+        ]
+      },
+      {
+        "name": "Glandular/solid tumor clusters",
+        "description": "Common metastatic architectural patterns of invasive breast carcinoma in lymph nodes. Glandular clusters show lumen formation with or without secretion; solid clusters appear as dense cohesive epithelial groups. Their recognition helps distinguish metastatic carcinoma from dispersed benign lymphoid cells or histiocytes.",
+        "related_cell_focus": [
+          "Cell arrangement",
+          "Cytoplasmic features",
+          "Nuclear morphology",
+          "Mucin/vacuoles"
+        ]
+      },
+      {
+        "name": "Sinus histiocytosis",
+        "description": "A major benign mimic characterized by expanded sinuses containing enlarged histiocytes with abundant foamy or granular cytoplasm. These cells usually lack cohesive epithelial growth, have relatively bland oval or kidney-shaped nuclei, fine chromatin, and inconspicuous nucleoli, helping distinguish them from metastatic carcinoma.",
+        "related_cell_focus": [
+          "Cell-sinus relationship",
+          "Cell size",
+          "Nuclear morphology",
+          "Cytoplasmic features",
+          "Cell arrangement"
+        ]
+      },
+      {
+        "name": "Necrotic or degenerative area",
+        "description": "Ischemic or degenerative areas that may occur within larger metastatic deposits. These regions show eosinophilic amorphous debris, ghost cells, nuclear dust, karyorrhexis, and loss of viable tissue structure. A transition zone from necrotic debris to viable atypical tumor cells at the periphery can strongly support a necrotic metastatic focus rather than benign tissue damage.",
+        "related_cell_focus": [
+          "Nuclear fragmentation/apoptosis",
+          "Necrosis-associated cytoplasmic degeneration",
+          "Cell arrangement",
+          "Nuclear morphology"
+        ]
+      }
+    ]
+  },
+  "cell_level": {
+    "description": "The cell level defines the microscopic cytologic and cell-context features used to distinguish benign lymphoid components, histiocytes, and metastatic epithelial tumor cells in lymph nodes.",
+    "Cell arrangement": {
+      "normal": "Lymphocytes are dispersed or densely packed but non-cohesive, without epithelial junctions, gland formation, or syncytial clustering. Histiocytes are scattered singly within sinuses and do not form cohesive nests.",
+      "abnormal": "Tumor cells show cohesive epithelial growth with nests, sheets, cords, glandular clusters, micropapillary-like aggregates, or Indian-file/single-cell infiltrative arrangements."
+    },
+    "Cell size": {
+      "normal": "Most background lymphocytes are small (approximately 6-8 μm) with scant cytoplasm. Reactive immunoblasts may be larger but remain non-cohesive and usually do not form epithelial clusters.",
+      "abnormal": "Metastatic tumor cells are typically enlarged, often about 3-5 times the size of a small lymphocyte, with more abundant cytoplasm and greater pleomorphism."
+    },
+    "Nuclear morphology": {
+      "normal": "Lymphocyte nuclei are round to slightly irregular with dark clumped chromatin. Histiocyte nuclei are oval, indented, or kidney-shaped with finer chromatin and smooth contours.",
+      "abnormal": "Tumor cell nuclei are irregular in contour, with angulation, notching, lobation, vesicular chromatin, chromatin unevenness, and sometimes thickened nuclear membranes."
+    },
+    "Nuclear atypia": {
+      "normal": "Benign lymphoid cells are relatively monomorphic, without marked pleomorphism or atypical mitotic activity.",
+      "abnormal": "Tumor cells show pleomorphism, enlarged nuclei, increased nuclear-to-cytoplasmic ratio, conspicuous nucleoli, and occasional atypical mitotic figures."
+    },
+    "Cytoplasmic features": {
+      "normal": "Lymphocytes have scant rim-like basophilic cytoplasm. Histiocytes may show foamy, pale, or granular cytoplasm and may contain phagocytosed debris.",
+      "abnormal": "Tumor cytoplasm is usually more abundant and may be eosinophilic, amphophilic, clear, vacuolated, dense, or granular depending on tumor subtype and degenerative state."
+    },
+    "Cell-sinus relationship": {
+      "normal": "Benign sinus contents remain within the sinus lumen without destructive invasion of the sinus wall, and the sinus architecture stays identifiable.",
+      "abnormal": "Tumor cells may fill and expand the sinus lumen as tumor emboli, adhere in cohesive groups along the sinus space, or breach the sinus lining to invade adjacent nodal parenchyma."
+    },
+    "Cell-stroma relationship": {
+      "normal": "Benign lymphoid cells are embedded within the native reticular stromal framework without desmoplastic response.",
+      "abnormal": "Metastatic tumor cells may distort the native lymphoid stroma and induce fibroblastic or collagenous stromal reaction (desmoplasia/sclerosis)."
+    },
+    "Infiltrative growth features": {
+      "normal": "Reactive processes do not show destructive epithelial infiltration through stroma or capsule.",
+      "abnormal": "Tumor cells infiltrate as irregular nests, cords, pseudopod-like extensions, or isolated single cells within lymphoid tissue, sometimes extending along stromal planes or through the capsule."
+    },
+    "Mucin/vacuoles": {
+      "normal": "Only occasional lipid vacuoles may be seen in macrophages; these do not imply epithelial differentiation.",
+      "abnormal": "Intracytoplasmic mucin vacuoles or signet-ring-like change support epithelial metastatic tumor, particularly when accompanied by cohesive growth and nuclear atypia."
+    },
+    "Nuclear fragmentation/apoptosis": {
+      "normal": "Scattered apoptotic bodies and tingible-body macrophages may normally be present in germinal centers, producing a starry-sky appearance.",
+      "abnormal": "Confluent karyorrhexis, nuclear dust, and coagulative necrosis favor degenerative change within a metastatic tumor focus, especially when adjacent viable atypical tumor cells are present."
+    },
+    "Necrosis-associated cytoplasmic degeneration": {
+      "normal": "Not a feature of normal viable lymphoid tissue.",
+      "abnormal": "Necrotic tumor areas may show cytoplasmic disintegration, hypereosinophilic granular debris, ghost-cell change, and a transition from non-viable material to viable atypical tumor cells at the lesion periphery."
+    }
+  }
+}

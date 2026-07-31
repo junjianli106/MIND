@@ -1,0 +1,82 @@
+{
+    "slide_level": {
+      "luad": {
+        "description": "Lung Adenocarcinoma (LUAD) is characterized by malignant epithelial cells showing glandular differentiation or mucin production. On whole slide images, it exhibits significant architectural heterogeneity, often presenting a mixture of growth patterns including acinar, papillary, micropapillary, solid, and lepidic. A hallmark is the presence of desmoplastic stroma and infiltrative borders.",
+        "diagnostic_features": ["True glandular lumina", "Intracellular mucin", "Lepidic growth along alveolar walls"]
+      },
+      "lusc": {
+        "description": "Lung Squamous Cell Carcinoma (LUSC) is characterized by cohesive tumor cells forming nests or sheets with evidence of squamous differentiation. Key histological features include keratinization (keratin pearls) and/or intercellular bridges. Growth is typically expansive or infiltrative with sharp demarcations from the surrounding stroma.",
+        "diagnostic_features": ["Keratin pearls", "Intercellular bridges", "Dense eosinophilic cytoplasm"]
+      }
+    },
+    "cell_level": {
+      "Nuclear Morphology": {
+        "luad": "Nuclei are generally round to oval with vesicular (open) chromatin and one or more prominent, centrally located eosinophilic nucleoli.",
+        "lusc": "Nuclei are often markedly pleomorphic, hyperchromatic (darkly stained), with irregular nuclear membranes and coarse, clumped chromatin."
+      },
+      "Cytoplasmic Features": {
+        "luad": "Abundant, pale, or vacuolated cytoplasm, reflecting secretory activity or lipid content. Lacks the dense, glassy appearance of squamous cells.",
+        "lusc": "Dense, opaque, and intensely eosinophilic (glassy) cytoplasm due to high keratin filament (tonofilament) content."
+      },
+      "Mucin and Secretions": {
+        "luad": "Frequent presence of cytoplasmic mucin vacuoles, potentially forming signet-ring cells. Extracellular mucin pools may also be present.",
+        "lusc": "True glandular mucin is absent; however, cells may show clear cytoplasm due to high glycogen levels (clear cell change)."
+      },
+      "Intercellular Bridges": {
+        "luad": "Absent. Cell borders are often indistinct or lack specialized adhesive filaments visible under light microscopy.",
+        "lusc": "A diagnostic hallmark. Visible as 'desmosomes' or fine spines stretching across the intercellular space between adjacent tumor cells."
+      },
+      "Degree of Keratinization": {
+        "luad": "Not observed. No individual cell dyskeratosis or keratin pearl formation.",
+        "lusc": "Varies from abundant (keratin pearls and individual cell dyskeratosis) in well-differentiated cases to focal in poorly differentiated cases."
+      },
+      "Cell Polarity and Arrangement": {
+        "luad": "Maintains apicobasal polarity in glandular and lepidic areas, with nuclei positioned toward the basement membrane.",
+        "lusc": "Polarity is typically lost. Cells arrange in stratified pavements or concentric layers within nests."
+      },
+      "Cell Size and Pleomorphism": {
+        "luad": "Mild to moderate anisocytosis, with significantly larger cells found in high-grade solid components.",
+        "lusc": "Striking pleomorphism with extreme variations in cell size and bizarre, angulated cell shapes."
+      }
+    },
+    "entity_level": {
+      "entities": [
+        {
+          "name": "Glandular and Acinar Architecture",
+          "description": "Circular or tubular tumor cell arrangements surrounding a central lumen, often filled with mucin or debris. Characteristic of LUAD.",
+          "related_cell_focus": ["Cell Polarity and Arrangement", "Mucin and Secretions", "Nuclear Morphology"]
+        },
+        {
+          "name": "Lepidic Growth Pattern",
+          "description": "Tumor cells crawling along the surface of intact alveolar walls without stromal or vascular invasion. Hallmarked by preservation of lung architecture.",
+          "related_cell_focus": ["Cell Polarity and Arrangement", "Nuclear Morphology", "Cytoplasmic Features"]
+        },
+        {
+          "name": "Squamous Nest and Keratin Pearl",
+          "description": "Cohesive, sharply demarcated nests of squamous cells. Central zones often undergo maturation into concentric, laminated keratin (pearls).",
+          "related_cell_focus": ["Intercellular Bridges", "Degree of Keratinization", "Cytoplasmic Features"]
+        },
+        {
+          "name": "Papillary and Micropapillary Structures",
+          "description": "Papillary features show tumor cells on fibrovascular cores; micropapillary features show small tufts of cells floating in alveolar spaces without cores.",
+          "related_cell_focus": ["Cell Polarity and Arrangement", "Cell Size and Pleomorphism", "Nuclear Morphology"]
+        },
+        {
+          "name": "Solid Pattern with Mucin or Dyskeratosis",
+          "description": "Dense sheets of cells without obvious glands or pearls. LUAD is confirmed by intracellular mucin; LUSC is confirmed by focal intercellular bridges or dyskeratosis.",
+          "related_cell_focus": ["Mucin and Secretions", "Intercellular Bridges", "Cell Size and Pleomorphism"]
+        },
+        {
+          "name": "Tumor-Stroma Interface and Invasive Front",
+          "description": "The boundary where tumor meets the lung parenchyma. LUAD often shows single-cell budding into desmoplasia; LUSC often shows broad, pushing borders or jagged tongues.",
+          "related_cell_focus": ["Cell Size and Pleomorphism", "Cell Polarity and Arrangement"]
+        },
+        {
+          "name": "Necrotic and Degenerative Area",
+          "description": "Includes 'dirty necrosis' with neutrophils (LUAD) and central comedo-like geographic necrosis with keratinous debris (LUSC).",
+          "related_cell_focus": ["Nuclear Morphology", "Degree of Keratinization"]
+        }
+      ]
+    }
+  }
+  
